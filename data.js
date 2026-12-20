@@ -75,7 +75,7 @@ window.portfolioData = {
       { label: "iOS", href: "#", status: "soon" },
     ],
     // Other products you've built as a founder (pulled by title from projects below).
-    alsoBuilt: ["Darzi Online"],
+    alsoBuilt: ["Muffin Play", "59secsnews", "Darzi Online"],
   },
 
   // ---------------- Photos ----------------
@@ -477,6 +477,48 @@ window.portfolioData = {
     },
 
     // ---- Personal projects ----
+    // partner (optional): { name, href } — shown as "Co-built with …" in
+    // the card and detail sheet. Platform "Web" projects are left out of
+    // the "Apps shipped to the stores" count.
+    {
+      type: "Personal",
+      icon: "assets/icons/muffinplay.png",
+      title: "Muffin Play",
+      status: "Live",
+      availability: "Available worldwide · in the browser",
+      description:
+        "Muffin Play is a growing collection of free browser games — puzzles, card games, word games and board games — that load instantly on a phone or computer with no downloads and no sign-up. Co-founded with a partner and live today, with new games and improvements shipped continuously.",
+      partner: { name: "Faisal Rashid", href: "https://uxfaisal.com" },
+      stack: ["JavaScript", "HTML5", "CSS", "Responsive design", "SEO"],
+      metrics: [
+        { label: "Role", value: "Co-founder & Developer" },
+        { label: "Platform", value: "Web" },
+        { label: "Stage", value: "Live · actively improving" },
+        { label: "Category", value: "Games" },
+      ],
+      links: [
+        { label: "Play now", href: "https://muffinplay.com", status: "live" },
+      ],
+    },
+    {
+      type: "Personal",
+      icon: "assets/icons/59secsnews.svg",
+      title: "59secsnews",
+      status: "Live",
+      availability: "Available worldwide · on the web",
+      description:
+        "59secsnews tells every story you need in under a minute — short, scannable summaries, with a tap through to the full story when you want more. Built and run as my own product: live and working today, and constantly being refined.",
+      stack: ["Next.js", "React", "Responsive design", "SEO"],
+      metrics: [
+        { label: "Role", value: "Founder & Developer" },
+        { label: "Platform", value: "Web" },
+        { label: "Stage", value: "Live · actively improving" },
+        { label: "Category", value: "News" },
+      ],
+      links: [
+        { label: "Website", href: "https://59secsnews.com", status: "live" },
+      ],
+    },
     {
       type: "Personal",
       icon: "https://play-lh.googleusercontent.com/ht3XNKped-LapFQDJFJplUs0AoovP8V3Pc_UenT69uM5F7otWZlpvBpQaB4_L_lrye_EzkyCE1wKjwCI6sma-A=s256", // fetched from Play Store listing

@@ -91,7 +91,9 @@
     .join("");
 
   // ---------- Stats ----------
-  const appsShipped = d.projects.reduce((n, p) => n + (p.icons ? p.icons.length : 1), 0);
+  const appsShipped = d.projects
+    .filter((p) => metric(p, "Platform") !== "Web")
+    .reduce((n, p) => n + (p.icons ? p.icons.length : 1), 0);
   const jobs = d.experience.filter((e) => !/final year/i.test(e.title));
   const ownProducts = d.projects.filter((p) => p.type === "Personal").length;
   const stats = [
@@ -147,7 +149,7 @@
       return `
       <button class="also reveal" data-project="${idx}" style="width:100%;text-align:left;color:inherit">
         <img src="${esc(p.icon)}" alt="" />
-        <div><span>Also founded</span><b>${esc(p.title)}</b></div>
+        <div><span>${p.partner ? "Also co-founded" : "Also founded"}</span><b>${esc(p.title)}</b></div>
         <span class="arrow">${esc(p.availability || "")} →</span>
       </button>`;
     })
@@ -162,7 +164,7 @@
       .map(({ p, i }) => {
         const sub =
           p.type === "Personal"
-            ? "Own product · " + (metric(p, "Platform") || "")
+            ? (p.partner ? "Co-built with " + p.partner.name : "Own product") + " · " + (metric(p, "Platform") || "")
             : [(metric(p, "Company") || "").split(",")[0], metric(p, "Category")].filter(Boolean).join(" · ");
         return `
         <button class="app-card reveal in" data-project="${i}">
@@ -207,6 +209,7 @@
       </div>
       <p class="body">${esc(p.description)}</p>
       <div class="kv">
+        ${p.partner ? `<div><small>Co-built with</small><b><a href="${esc(p.partner.href)}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">${esc(p.partner.name)}</a></b></div>` : ""}
         ${p.contribution ? `<div><small>Contribution</small><b>${esc(p.contribution)}</b></div>` : ""}
         ${p.availability ? `<div><small>Availability</small><b>${esc(p.availability)}</b></div>` : ""}
         ${(p.metrics || [])
