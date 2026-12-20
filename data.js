@@ -39,11 +39,16 @@ window.portfolioData = {
     experienceIntro:
       "From an Android final-year project and Flutter freelancing to senior iOS roles for teams in Pakistan, Saudi Arabia and the US — while building my own products on the side.",
     // Your main photo, shown in the hero. Put the file in assets/photos/.
-    portrait: "assets/photos/portrait.jpg",
-    // Small iOS-style notifications floating over your portrait.
+    // portrait-cutout.png is portrait.jpg with the background removed; the
+    // animated colour background behind it is drawn in CSS (.portrait).
+    portrait: "assets/photos/portrait-cutout.png",
+    // Small iOS-style notifications floating over your portrait (up to 4;
+    // the 4th is hidden on phones).
     notifications: [
       { app: "Kabootar Bazi", text: "Tournament results published", icon: "https://play-lh.googleusercontent.com/ht3XNKped-LapFQDJFJplUs0AoovP8V3Pc_UenT69uM5F7otWZlpvBpQaB4_L_lrye_EzkyCE1wKjwCI6sma-A=s256" },
       { app: "App Store Connect", text: "Circl — new version is live", icon: "assets/icons/circlonline.png" },
+      { app: "Muffin Play", text: "New game just dropped", icon: "assets/icons/muffinplay.png" },
+      { app: "59secsnews", text: "Top stories in 59 seconds", icon: "assets/icons/59secsnews.svg" },
     ],
   },
 

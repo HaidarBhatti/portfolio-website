@@ -76,10 +76,11 @@
     portrait.innerHTML = `<div class="ph-empty">${ICON.image}<span>Your portrait goes here</span><code>${esc(pr.portrait)}</code></div>`;
   };
   portraitImg.src = pr.portrait;
+  portrait.innerHTML = `<div class="pbg" aria-hidden="true"><i></i><i></i><i></i></div>`;
   portrait.appendChild(portraitImg);
 
   $("notifs").innerHTML = (pr.notifications || [])
-    .slice(0, 2)
+    .slice(0, 4)
     .map(
       (n, i) => `
       <div class="notif n${i + 1}">
