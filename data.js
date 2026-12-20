@@ -40,7 +40,7 @@ window.portfolioData = {
       "From an Android final-year project and Flutter freelancing to senior iOS roles for teams in Pakistan, Saudi Arabia and the US — while building my own products on the side.",
     // Your main photo, shown in the hero. Put the file in assets/photos/.
     // portrait-cutout.png is portrait.jpg with the background removed; the
-    // animated colour background behind it is drawn in CSS (.portrait).
+    // studio-grey background behind it is drawn in CSS (.portrait).
     portrait: "assets/photos/portrait-cutout.png",
     // Small iOS-style notifications floating over your portrait (up to 4;
     // the 4th is hidden on phones).
